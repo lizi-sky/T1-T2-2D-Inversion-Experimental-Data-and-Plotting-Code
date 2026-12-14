@@ -74,12 +74,8 @@ draw_stone      % per dataset: 1 3D echo plot + 3 T1-T2 spectra
 ## Data Availability Statement
 
 The data and plotting code that support the findings of this study are openly
-available on GitHub at <https://github.com/<user>/<repo>> (DOI: 10.5281/zenodo.25173399).
+available on GitHub at https://github.com/lizi-sky/T1-T2-2D-Inversion-Experimental-Data-and-Plotting-Code.git (DOI: 10.5281/zenodo.25173399).
 
-## Citation
-
-To cite this data and code, please reference:
-<paper citation>
 
 ## License
 
