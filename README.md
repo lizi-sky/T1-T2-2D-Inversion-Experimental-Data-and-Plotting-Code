@@ -74,9 +74,7 @@ draw_stone      % per dataset: 1 3D echo plot + 3 T1-T2 spectra
 ## Data Availability Statement
 
 The data and plotting code that support the findings of this study are openly
-available on GitHub at <https://github.com/<user>/<repo>> (DOI: <10.5281/zenodo.xxxxxxx>).
-The large training datasets (`train_input.npy` / `train_label.npy`, ~1.4 GB) are
-hosted separately at <Zenodo / IEEE DataPort>, DOI: <...>.
+available on GitHub at <https://github.com/<user>/<repo>> (DOI: 10.5281/zenodo.25173399).
 
 ## Citation
 
