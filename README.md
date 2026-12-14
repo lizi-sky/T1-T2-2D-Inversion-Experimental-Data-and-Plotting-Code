@@ -1,3 +1,5 @@
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25173399.svg)](https://doi.org/10.5281/zenodo.25173399)
+
 # T1–T2 2D Inversion: Experimental Data and Plotting Code
 
 This repository provides the experimental data and MATLAB plotting code for
